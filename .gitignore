@@ -63,10 +63,17 @@ certs/
 *.temp
 .cache/
 
-# Generated Word documents (don't commit generated files)
+# Generated documents (don't commit generated files)
+*.pdf
 *.docx
 *.doc
 
 # Claude Code
 .claude/
 .claude.json
+
+# Documents personnels (CV, lettres, documents générés) : jamais dans Git
+/input/
+/results/
+/cv/
+/lettres/

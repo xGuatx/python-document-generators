@@ -67,7 +67,7 @@ sommaire = [
     "8. Annexes"
 ]
 for item in sommaire:
-    document.add_paragraph(item, style="List Number")
+    document.add_paragraph(item)
 
 document.add_page_break()
 
@@ -186,7 +186,7 @@ document.add_page_break()
 # 7. CONCLUSION
 # ======================================================
 conclusion = (
-    "En conclusion, ce projet au sein de {REPORT_INFO['company_name']} a été [QUALIFICATIF]. "
+    f"En conclusion, ce projet au sein de {REPORT_INFO['company_name']} a été [QUALIFICATIF]. "
     "Il m'a permis de valider [ACQUIS]. Je suis désormais en mesure de [PERSPECTIVES]."
 )
 document.add_heading("7. Conclusion", level=1)

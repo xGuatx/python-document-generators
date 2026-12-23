@@ -190,6 +190,7 @@ def draw_left_column(c, width, height):
     y -= 3 * mm
 
     # === COMPÉTENCES ===
+    c.setFillColor(WHITE)
     c.setFont("Helvetica-Bold", 10)
     c.drawString(x, y, "Compétences")
     y -= 5 * mm
@@ -207,6 +208,7 @@ def draw_left_column(c, width, height):
     y -= 3 * mm
 
     # === CENTRES D'INTÉRÊT ===
+    c.setFillColor(WHITE)
     c.setFont("Helvetica-Bold", 10)
     c.drawString(x, y, "Centres d'intérêt")
     y -= 5 * mm
@@ -246,11 +248,11 @@ def draw_right_column(c, width, height):
         c.drawString(x, y, exp["date"])
         c.setFillColor(colors.black)
         c.setFont("Helvetica-Bold", 9.5)
-        c.drawString(x + 36 * mm, y, exp["title"])
+        c.drawString(x + 40 * mm, y, exp["title"])
         y -= 3.8 * mm
         c.setFont("Helvetica-Oblique", 8.5)
         c.setFillColor(TEXT_GRAY)
-        c.drawString(x + 36 * mm, y, exp["company"])
+        c.drawString(x + 40 * mm, y, exp["company"])
         c.setFillColor(colors.black)
 
         y -= 4.5 * mm
@@ -277,17 +279,17 @@ def draw_right_column(c, width, height):
         c.setFillColor(colors.black)
         
         c.setFont("Helvetica-Bold", 9.5)
-        c.drawString(x + 36 * mm, y, form["title"])
+        c.drawString(x + 40 * mm, y, form["title"])
         y -= 3.8 * mm
         
         if form["subtitle"]:
             c.setFont("Helvetica-Bold", 9.5)
-            c.drawString(x + 36 * mm, y, form["subtitle"])
+            c.drawString(x + 40 * mm, y, form["subtitle"])
             y -= 3.8 * mm
             
         c.setFont("Helvetica-Oblique", 8.5)
         c.setFillColor(TEXT_GRAY)
-        c.drawString(x + 36 * mm, y, form["location"])
+        c.drawString(x + 40 * mm, y, form["location"])
         c.setFillColor(colors.black)
         y -= 6 * mm
 
